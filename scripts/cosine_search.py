@@ -15,18 +15,11 @@ with open(ROOT / "processed" / "embeddings.json", "r", encoding="utf-8") as f:
     embeddings = json.load(f)
 
 
-def embed_query(query: str):
-    """
-    Embed a query using the same model used for chunk embeddings.
-    """
+def embed_query(query):
     return model.encode(query)
 
 
-def cosine_search(query: str):
-    """
-    Search for a query in the processed chunks and return the matching chunks.
-    """
-
+def cosine_search(query):
     query_embedding = embed_query(query)
 
     scores = []
