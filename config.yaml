@@ -1,0 +1,11 @@
+# 2025 draft revision excluded, see README
+# using a list in case we want to add more documents in the future
+
+documents:
+  - id: "eu_gmp_annex11_2011"
+    title: "EU GMP Annex 11: Computerised Systems"
+    version: "revision 1, 2011"
+    in_operation_from: "2011-06-30"
+    download_date: "2026-12-07"
+    url: "https://health.ec.europa.eu/system/files/2016-11/annex11_01-2011_en_0.pdf"
+    sha256: "8ec11211ba33bf88ad4e71acc6bf60fd0e7823cfa495b116872e2c287e4aebbb"
